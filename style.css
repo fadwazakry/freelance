@@ -1,0 +1,40 @@
+body{width: 700px;
+background-color: brown;
+display: flex;
+flex-direction: column-reverse;
+
+
+}
+.box1{
+    
+    
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+}
+
+.box2{
+
+    background-color: blueviolet;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+
+
+}
+
+.box3{
+
+    background-color: rgb(161, 224, 59);
+    height: 100px;
+    width: 100px;
+    display: flex;
+    justify-content: end;
+
+
+
+
+}
